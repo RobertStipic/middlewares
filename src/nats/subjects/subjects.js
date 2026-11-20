@@ -18,5 +18,6 @@ export const Subjects = Object.freeze({
   SubscriptionAdminExtended: "subscription:admin-extended",
   MovieUpdated: "movie:updated",
   AdminActionLogged: "admin:action-logged",
+  MovieRatingUpdated: "movie:rating-updated",
   StreamName: "VODAPP",
 });
